@@ -4,6 +4,10 @@ Sistema já em funcionamento, com os módulos de **clientes**, **categorias de v
 
 Este é o ponto de partida para o desafio do caderno de prova: evoluir o sistema com o **Módulo de Gestão de Estoque da Frota**, sem alterar o que já está funcionando aqui.
 
+## Desafio
+Desenvolver e Integrar o modulo de Gestão de Estoque da frota, utilizando as tabelas e funcionalidades já disponíveis de cliente Veiculo e frota.
+o novo módulo deverá permitir controlar movimentações de estoque como saídas e retornos de locação e devolução com suas respectivas datas e registros.
+
 ## Stack
 
 - **Backend**: Node.js + JavaScript (ES Modules) + Express + **Sequelize (ORM)**, arquitetura em padrão MVC (`models` / `controllers` / `routes`), com conexão configurada em `src/database/database.js`.
